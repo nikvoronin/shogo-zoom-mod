@@ -1,6 +1,6 @@
 # Lithtech Shogo Zoom Mod
 
-/shogo-madding-logo/
+![shogo-madding-logo](https://github.com/user-attachments/assets/f3536341-f83c-46e9-854e-b52526a7c38d)
 
 - [Shogo: Mobile Armor Division](#shogo-mobile-armor-division)
 - [Install the Zoom Mod](#install-the-zoom-mod)
@@ -29,7 +29,7 @@
 
 ## Install the Zoom Mod
 
-- Grab the `.dll` files from the [Releases](#) section.
+- Grab the `.dll` files from the [Releases](https://github.com/nikvoronin/shogo-zoom-mod/releases) section.
 - Drop them into your game folder, replacing the existing files.
 
 ## Build from Sources
@@ -336,7 +336,7 @@ AddAction Zoom 80
 
 Я так и не понял причину, по которой мне пришлось прописывать `AddAction` в `autoexec.cfg`. То ли это баг, то ли так и должно быть, но если удалить из `autoexec.cfg` другие `AddAction`, то другие действия перестают работать. Неужели так задумано?
 
-Исходники и библиотеки можно посмотреть/забрать в ~~статье — “Исходники Shogo Zoom“~~ [Releases](#) секции.
+Исходники и библиотеки можно посмотреть/забрать в ~~статье — “Исходники Shogo Zoom“~~ [Releases](https://github.com/nikvoronin/shogo-zoom-mod/releases) секции.
 
 ## Shogo и mouse-руль aka wheel
 
