@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "RiotClientShell", "RiotClientShell.vcproj", "{080496CB-27C4-4E16-9D85-FC1220219397}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Demo Debug|Win32 = Demo Debug|Win32
+		Demo Release|Win32 = Demo Release|Win32
+		Korean Release|Win32 = Korean Release|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{080496CB-27C4-4E16-9D85-FC1220219397}.Debug|Win32.ActiveCfg = Debug|Win32
+		{080496CB-27C4-4E16-9D85-FC1220219397}.Debug|Win32.Build.0 = Debug|Win32
+		{080496CB-27C4-4E16-9D85-FC1220219397}.Demo Debug|Win32.ActiveCfg = Demo Debug|Win32
+		{080496CB-27C4-4E16-9D85-FC1220219397}.Demo Debug|Win32.Build.0 = Demo Debug|Win32
+		{080496CB-27C4-4E16-9D85-FC1220219397}.Demo Release|Win32.ActiveCfg = Demo Release|Win32
+		{080496CB-27C4-4E16-9D85-FC1220219397}.Demo Release|Win32.Build.0 = Demo Release|Win32
+		{080496CB-27C4-4E16-9D85-FC1220219397}.Korean Release|Win32.ActiveCfg = Korean Release|Win32
+		{080496CB-27C4-4E16-9D85-FC1220219397}.Korean Release|Win32.Build.0 = Korean Release|Win32
+		{080496CB-27C4-4E16-9D85-FC1220219397}.Release|Win32.ActiveCfg = Release|Win32
+		{080496CB-27C4-4E16-9D85-FC1220219397}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
